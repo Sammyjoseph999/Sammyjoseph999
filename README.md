@@ -17,6 +17,7 @@ I build data and machine learning tools, mostly in Python. My main work is on cl
 | [arxiv-hybrid-search](https://github.com/Sammyjoseph999/arxiv-hybrid-search) | Keyword, vector and hybrid search compared on 5,000 arXiv papers | Keywords win for a known paper (93% against 84%), vectors for a topic; rank-fusion hybrid was worse than keywords alone |
 | [vibration-monitoring-rag](https://github.com/Sammyjoseph999/vibration-monitoring-rag) | RAG assistant over vendor and reference pages, running on open models. [Live demo](https://huggingface.co/spaces/sammyjoseph/vibration-monitoring-assistant) | Right source ranked first for 10 of 10 test questions after a chunking fix |
 | [car-manual-rag](https://github.com/Sammyjoseph999/car-manual-rag) | Dashboard-warning assistant that retrieves and quotes a car manual | Right entry first for 31 of 32 warnings, against 24 of 32 for fixed-size chunks |
+| [graph-rag-vs-vector-rag](https://github.com/Sammyjoseph999/graph-rag-vs-vector-rag) | Vector search, a knowledge graph and a LangGraph agent answering multi-step questions over 69 articles on East African crops and climate, every answer labelled by hand | The graph led on questions drafted from its own paths (54% against 18%); on questions written without it the agent did best (55% against 41% and 32%) |
 | [do-more-agents-help](https://github.com/Sammyjoseph999/do-more-agents-help) | Single agent vs supervisor vs swarm on 45 finance questions with exact answers from SEC filings | The supervisor was most accurate (71% against 62%) at 1.8× the tokens; the single agent filled calculations with figures it never looked up in 42% of runs |
 | [bird-count-intake-agent](https://github.com/Sammyjoseph999/bird-count-intake-agent) | Tool-using agent (FastMCP + OpenAI) that cleans messy field notes into validated records | Rules enforced in a tool layer covered by 49 offline tests |
 
@@ -28,6 +29,7 @@ I build data and machine learning tools, mostly in Python. My main work is on cl
 | [insurance-charges](https://github.com/Sammyjoseph999/insurance-charges) | What drives medical insurance charges, with three models compared | A linear model with one smoker/BMI interaction beats tuned gradient boosting (R² 0.91 against 0.90) |
 | [movie-recommender](https://github.com/Sammyjoseph999/movie-recommender) | Five top-N recommenders compared on MovieLens, scored on each user's later ratings | PureSVD and EASE beat a popularity list by about 40%; the classic correlation approach falls 31% below it |
 | [credit-card-segments](https://github.com/Sammyjoseph999/credit-card-segments) | Behavioural segments of 30,000 card customers, checked for stability and against later defaults | Four stable segments; one eighth of customers defaults at 59%, against 16-19% for the rest |
+| [plant-disease-lab-to-field](https://github.com/Sammyjoseph999/plant-disease-lab-to-field) | Plant disease classifier trained on lab photos (PlantVillage), tested on field photos (PlantDoc), then fixed and shrunk for a phone | 98% in the lab, 25% in the field; frozen DINOv2 features reach 46% without field labels and 63% with 20 per class, in a 4 MB Core ML model |
 | [ipo-listing-gains-pytorch](https://github.com/Sammyjoseph999/ipo-listing-gains-pytorch) | PyTorch classifier for IPO listing gains, compared with logistic regression | 65-67% accuracy over 20 splits against a 55% baseline; the simple model wins |
 
 ### Data analysis
@@ -42,7 +44,7 @@ More analysis and modelling projects are in my [repositories](https://github.com
 ## Tools I use
 
 - **Languages:** Python, SQL
-- **Data and modelling:** pandas, NumPy, SciPy, scikit-learn, PyTorch, statsmodels, MLflow
+- **Data and modelling:** pandas, NumPy, SciPy, scikit-learn, PyTorch, torchvision, statsmodels, MLflow, Core ML
 - **Search and LLM applications:** sentence-transformers, BM25, ChromaDB, Qdrant, Hugging Face Transformers, LangChain, LlamaIndex, FastMCP, LangGraph, MLX, Pydantic, OpenAI API
 - **Geospatial and climate:** xarray, Google Earth Engine
 - **Practice:** pytest, GitHub Actions, Git, Jupyter, DuckDB, REST APIs
